@@ -1,8 +1,8 @@
-# LYRA: Cozy Day & Focus Companion (`v1.4.4`)
+# LYRA: Cozy Day & Focus Companion (`v1.4.5`)
 
 LYRA is a private, local-first companion for **Windows Desktop** and **Android Mobile** that brings together daily task management, calendar coordination, Pomodoro focus tracking, procedural ambient soundscapes, and optional cloud sync.
 
-**Latest Release:** `v1.4.4`
+**Latest Release:** `v1.4.5`
 
 ---
 
@@ -13,9 +13,9 @@ LYRA is a private, local-first companion for **Windows Desktop** and **Android M
 No Node.js, terminal, or coding setup required.
 
 1. Open the **[Releases](../../releases)** page on GitHub.
-2. Under the latest release **Assets** (`v1.4.4`), download either:
-   - **`LYRA Setup 1.4.4.exe`**: Standard Windows installer (adds Start Menu and Desktop shortcuts).
-   - **`LYRA 1.4.4.exe`**: Portable executable (run directly with no installation).
+2. Under the latest release **Assets** (`v1.4.5`), download either:
+   - **`LYRA Setup 1.4.5.exe`**: Standard Windows installer (adds Start Menu and Desktop shortcuts).
+   - **`LYRA 1.4.5.exe`**: Portable executable (run directly with no installation).
 3. Double-click the downloaded `.exe` to launch LYRA.
 
 #### Windows SmartScreen Note
@@ -28,7 +28,7 @@ To launch it:
 
 ### Android Mobile
 
-1. Download **`LYRA.apk`** (`v1.4.4`) from the **[Releases](../../releases)** page (or via the in-app update prompt).
+1. Download **`LYRA.apk`** (`v1.4.5`) from the **[Releases](../../releases)** page (or via the in-app update prompt).
 2. Open the `.apk` file on your Android device and allow installation from your browser/file manager if prompted.
 3. Grant **Notifications** and **Battery Optimization exemption** when prompted so reminders fire reliably in the background.
 
